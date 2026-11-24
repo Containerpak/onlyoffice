@@ -4,7 +4,7 @@
   "name": "ONLYOFFICE Desktop Editors",
   "description": "Edit text documents, spreadsheets, presentations, forms and PDF files.",
   "version": "9.4.0",
-  "image": "ghcr.io/containerpak/onlyoffice@sha256:a335f1d2c6b6ded42767f31ecc85bd72bf993d026aa85e2ef3bdf314e76f89e1",
+  "image": "ghcr.io/containerpak/onlyoffice@sha256:29ebdf78e4c279325da849b875e18875b03717c87e9efb02976e9849750fafee",
   "binaries": [
     "/usr/bin/desktopeditors"
   ],
